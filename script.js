@@ -272,6 +272,22 @@ function renderDetailPage() {
       <h1>${product.name}</h1>
       <p class="detail-price">${product.price}</p>
       <p>${product.description}</p>
+      ${product.video ? `
+        <div class="detail-video">
+          <h2>Produktvideo</h2>
+          <div class="video-frame">
+            <iframe
+              src="${product.video}"
+              title="Video zu ${product.name}"
+              loading="lazy"
+              frameborder="0"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      ` : ''}
       <div class="detail-facts">
         <article class="detail-fact">
           <strong>Kollektion</strong>

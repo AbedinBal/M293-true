@@ -9,7 +9,7 @@ const PRODUCTS = [
     description:
       'Tom Ford Eau de Grey Vetiver setzt auf einen klaren, stilvollen Vetiver-Charakter mit zitrischem Auftakt und trockener Holzbasis. Der Duft passt zu Business, Abend und einem gepflegten Signature-Stil.',
     notes: ['Vetiver', 'Zitrus', 'Holznoten'],
-    video: 'https://www.youtube.com/embed/4M1x1R8U8G4'
+    video: null
   },
   {
     id: 'acqua-di-parma-bergamotto',
@@ -21,7 +21,7 @@ const PRODUCTS = [
     description:
       'Acqua di Parma Bergamotto di Calabria La Spugnatura bringt mediterrane Frische, Zitrushelligkeit und eine elegante, saubere Ausstrahlung zusammen. Ideal für Alltag, Sommer und einen leichten Luxusduft.',
     notes: ['Bergamotte', 'Zitrus', 'Frische Noten'],
-    video: 'https://www.youtube.com/embed/2Vv-BfVoq4g'
+    video: null
   },
   {
     id: 'ysl-libre',
@@ -33,7 +33,7 @@ const PRODUCTS = [
     description:
       'YSL Libre kombiniert florale Wärme mit aromatischer Frische und einer selbstbewussten, modernen Ausstrahlung. Der Duft wirkt elegant, feminin und zugleich markant.',
     notes: ['Lavendel', 'Orangenblüte', 'Vanille'],
-    video: 'https://www.youtube.com/embed/fRh_vgS2dFE'
+    video: null
   },
   {
     id: 'clive-christian-1872',
@@ -45,7 +45,7 @@ const PRODUCTS = [
     description:
       'Clive Christian 1872 Feminine ist ein edler Duft mit frischen Zitrusnoten, floraler Mitte und raffinierter Tiefe. Er passt zu besonderen Anlässen und zu einer klassisch-luxuriösen Duftwahl.',
     notes: ['Zitrus', 'Blüten', 'Grüne Akkorde'],
-    video: 'https://www.youtube.com/embed/JGwWNGJdvx8'
+    video: null
   },
   {
     id: 'bleu-de-chanel',
@@ -57,7 +57,7 @@ const PRODUCTS = [
     description:
       'Bleu de Chanel verbindet Frische mit dunkler Eleganz. Zitrische Helligkeit, aromatische Würze und eine holzige Basis machen ihn zu einem vielseitigen Duft für Alltag und Abend.',
     notes: ['Zitrus', 'Weihrauch', 'Holznoten'],
-    video: 'https://www.youtube.com/embed/kJQP7kiw5Fk'
+    video: 'https://www.youtube-nocookie.com/embed/JAGVLUKdlP0?rel=0'
   },
   {
     id: 'armani-stronger-with-you-powerfully',
@@ -69,7 +69,7 @@ const PRODUCTS = [
     description:
       'Emporio Armani Stronger With You Powerfully ist ein intensiver Duft mit würziger Wärme, amberartiger Tiefe und einer sinnlichen Ausstrahlung. Er passt besonders gut zu Abend, Herbst und besonderen Anlässen.',
     notes: ['Gewürze', 'Amber', 'Warme Holznoten'],
-    video: 'https://www.youtube.com/embed/CevxZvSJLk8'
+    video: null
   },
   {
     id: 'armani-stronger-with-you-leather',
@@ -81,7 +81,7 @@ const PRODUCTS = [
     description:
       'Emporio Armani Stronger With You Leather verbindet die typische Stronger-With-You-Signatur mit einer trockenen Ledernote. Dadurch wirkt der Duft warm, maskulin und besonders ausdrucksstark.',
     notes: ['Leder', 'Kastanie', 'Lavendel'],
-    video: 'https://www.youtube.com/embed/OPf0YbXqDm0'
+    video: null
   },
   {
     id: 'armani-stronger-with-you-spices',
@@ -93,7 +93,7 @@ const PRODUCTS = [
     description:
       'Emporio Armani Stronger With You Spices setzt auf eine würzige, warme Interpretation der Reihe. Der Duft wirkt intensiv, modern und eignet sich gut für Abend, Winter und festliche Anlässe.',
     notes: ['Gewürze', 'Süsse Noten', 'Warme Akkorde'],
-    video: 'https://www.youtube.com/embed/pRpeEdMmmQ0'
+    video: null
   },
   {
     id: 'jpg-scandal-pour-homme',
@@ -105,7 +105,7 @@ const PRODUCTS = [
     description:
       'Jean Paul Gaultier Scandal Pour Homme kombiniert süsse Wärme mit maskuliner Tiefe. Die markante Flasche und der kraftvolle Duftcharakter machen ihn ideal für Abend, Party und kühle Tage.',
     notes: ['Karamell', 'Tonkabohne', 'Vetiver'],
-    video: 'https://www.youtube.com/embed/e-ORhEE9VVg'
+    video: null
   },
   {
     id: 'jpg-ultra-male',
@@ -117,7 +117,7 @@ const PRODUCTS = [
     description:
       'Jean Paul Gaultier Ultra Male ist eine bekannte, kräftige Duftsignatur mit süssen und würzigen Akzenten. Er passt besonders gut zu Nachtleben, Winter und einem auffälligen Stil.',
     notes: ['Birne', 'Zimt', 'Vanille'],
-    video: 'https://www.youtube.com/embed/hT_nvWreIhg'
+    video: null
   },
   {
     id: 'jpg-le-beau-le-parfum',
@@ -129,7 +129,7 @@ const PRODUCTS = [
     description:
       'Jean Paul Gaultier Le Beau Le Parfum verbindet frische, süsse und dunklere Noten zu einem sinnlichen Duft. Er wirkt modern, auffällig und eignet sich sehr gut für Abend und Sommernächte.',
     notes: ['Kokos', 'Tonkabohne', 'Holznoten'],
-    video: 'https://www.youtube.com/embed/lWA2pjMjpBs'
+    video: null
   }
 ];
 
